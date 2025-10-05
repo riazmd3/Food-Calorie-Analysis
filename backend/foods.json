@@ -1,0 +1,88 @@
+{
+  "Apple": {
+    "calories": 52,
+    "protein": 0.3,
+    "fat": 0.2,
+    "carbs": 14,
+    "per": "100g"
+  },
+  "Banana": {
+    "calories": 89,
+    "protein": 1.1,
+    "fat": 0.3,
+    "carbs": 23,
+    "per": "100g"
+  },
+  "Pizza": {
+    "calories": 266,
+    "protein": 11,
+    "fat": 10,
+    "carbs": 33,
+    "per": "100g"
+  },
+  "Burger": {
+    "calories": 295,
+    "protein": 17,
+    "fat": 14,
+    "carbs": 26,
+    "per": "100g"
+  },
+  "Chicken Gravy": {
+    "parts": [
+      { "name": "Breast", "calories": 165, "protein": 31, "fat": 3.6, "carbs": 0, "per": "100g" },
+      { "name": "Leg", "calories": 209, "protein": 26, "fat": 10.9, "carbs": 0, "per": "100g" },
+      { "name": "Wing", "calories": 203, "protein": 30, "fat": 8.1, "carbs": 0, "per": "100g" }
+    ]
+  },
+  "Rice": {
+    "calories": 130,
+    "protein": 2.7,
+    "fat": 0.3,
+    "carbs": 28,
+    "per": "100g"
+  },
+  "Fries": {
+    "calories": 312,
+    "protein": 3.4,
+    "fat": 15,
+    "carbs": 41,
+    "per": "100g"
+  },
+  "Idli": {
+    "calories": 60,
+    "protein": 2.5,
+    "fat": 0.4,
+    "carbs": 12,
+    "per": "1 piece"
+  },
+  "Chapathi": {
+    "calories": 120,
+    "protein": 3.1,
+    "fat": 3.7,
+    "carbs": 18,
+    "per": "1 piece"
+  },
+  "Vada": {
+    "calories": 240,
+    "protein": 6,
+    "fat": 12,
+    "carbs": 28,
+    "per": "1 piece"
+  },
+  "Soda": {
+    "calories": 41,
+    "protein": 0,
+    "fat": 0,
+    "carbs": 10.6,
+    "per": "100ml"
+  },
+  "Tomato": {
+    "calories": 18,
+    "protein": 0.9,
+    "fat": 0.2,
+    "carbs": 3.9,
+    "per": "100g"
+  }
+}
+
+
